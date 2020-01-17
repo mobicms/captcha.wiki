@@ -1,6 +1,18 @@
 # A simple PHP CAPTCHA library
 Prevent form spam by generating random Captcha images.
 
+
+## Installation
+
+The preferred method of installation is via [Composer](http://getcomposer.org). Run the following
+command to install the package and add it as a requirement to your project's
+`composer.json`:
+
+```bash
+composer require mobicms/captcha
+```
+
+
 ## Usage
 
 - Display in form:
